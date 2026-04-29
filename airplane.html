@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aeroplane Tickets - ALI RAZA Ticket Booking Office</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">ALI RAZA</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="train.html">Train Ticket</a></li>
+                    <li><a href="bus.html">Bus Ticket</a></li>
+                    <li><a href="airplane.html" class="active">Aeroplane Ticket</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 600%22><rect fill=%22%231e3c72%22 width=%221200%22 height=%22600%22/><path fill=%22%232a5298%22 d=%22M100 200 Q300 150 500 200 Q700 250 900 200 L1100 250 L1100 600 L0 600 L0 250 Z%22/><circle fill=%22%23ffd700%22 cx=%22600%22 cy=%22100%22 r=%2215%22/></svg>');">
+        <div class="hero-content">
+            <h1>Aeroplane Tickets</h1>
+            <p>Fly high with best flight deals</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="booking-form">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: #1e3c72;">Flight Booking</h2>
+                <form id="flightForm">
+                    <div class="form-group">
+                        <label>From Airport</label>
+                        <select required>
+                            <option value="">Select Airport</option>
+                            <option>Lahore (LHE)</option>
+                            <option>Karachi (KHI)</option>
+                            <option>Islamabad (ISB)</option>
+                            <option>Peshawar (PEW)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>To Airport</label>
+                        <select required>
+                            <option value="">Select Airport</option>
+                            <option>Lahore (LHE)</option>
+                            <option>Karachi (KHI)</option>
+                            <option>Islamabad (ISB)</option>
+                            <option>Peshawar (PEW)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Departure Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Passengers</label>
+                        <select required>
+                            <option value="">Select</option>
+                            <option>1 Adult</option>
+                            <option>2 Adults</option>
+                            <option>1 Adult + 1 Child</option>
+                        </select>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group">
+                            <label>Class</label>
+                            <select>
+                                <option>Economy</option>
+                                <option>Business</option>
+                                <option>First Class</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Round Trip</label>
+                            <input type="checkbox">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%; margin-top: 1rem;">Search Flights</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 ALI RAZA Ticket Booking Office. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('flightForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('✈️ Flight search in progress! Best deals coming your way.');
+        });
+    </script>
+</body>
+</html>

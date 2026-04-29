@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALI RAZA - Ticket Booking Office | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">ALI RAZA</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="train.html">Train Ticket</a></li>
+                    <li><a href="bus.html">Bus Ticket</a></li>
+                    <li><a href="airplane.html">Aeroplane Ticket</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ALI RAZA</h1>
+            <p>Your Trusted Ticket Booking Office</p>
+            <a href="#services" class="btn">Book Your Ticket Now</a>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <i class="fas fa-train"></i>
+                    <h3>Train Tickets</h3>
+                    <p>Book train tickets across Pakistan with ease. Fast, secure, and reliable.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-bus"></i>
+                    <h3>Bus Tickets</h3>
+                    <p>Travel comfortably with our extensive bus network. Best prices guaranteed.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-plane"></i>
+                    <h3>Aeroplane Tickets</h3>
+                    <p>Fly to your destination with domestic and international flights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 ALI RAZA Ticket Booking Office. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Tickets - ALI RAZA Ticket Booking Office</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">ALI RAZA</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="train.html">Train Ticket</a></li>
+                    <li><a href="bus.html" class="active">Bus Ticket</a></li>
+                    <li><a href="airplane.html">Aeroplane Ticket</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 600%22><rect fill=%22%232a5298%22 width=%221200%22 height=%22600%22/><rect fill=%22%231e3c72%22 x=%22200%22 y=%22300%22 width=%22800%22 height=%22150%22 rx=%2220%22/><circle fill=%22%23ffd700%22 cx=%22300%22 cy=%22450%22 r=%2220%22/><circle fill=%22%23ffd700%22 cx=%22900%22 cy=%22450%22 r=%2220%22/></svg>');">
+        <div class="hero-content">
+            <h1>Bus Tickets</h1>
+            <p>Comfortable bus travel across cities</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="booking-form">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: #1e3c72;">Bus Ticket Booking</h2>
+                <form id="busForm">
+                    <div class="form-group">
+                        <label>From City</label>
+                        <select required>
+                            <option value="">Select City</option>
+                            <option>Lahore</option>
+                            <option>Karachi</option>
+                            <option>Islamabad</option>
+                            <option>Multan</option>
+                            <option>Peshawar</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>To City</label>
+                        <select required>
+                            <option value="">Select City</option>
+                            <option>Lahore</option>
+                            <option>Karachi</option>
+                            <option>Islamabad</option>
+                            <option>Multan</option>
+                            <option>Peshawar</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Travel Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Seats</label>
+                        <select required>
+                            <option value="">Select</option>
+                            <option>1 Seat</option>
+                            <option>2 Seats</option>
+                            <option>3 Seats</option>
+                            <option>4+ Seats</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%; margin-top: 1rem;">Find Buses</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 ALI RAZA Ticket Booking Office. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('busForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('🚌 Bus search started! Available buses will show here.');
+        });
+    </script>
+</body>
+</html>
